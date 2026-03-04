@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\paul1\\Downloads\\TiendaApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmhistorialventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|c:\\users\\paul1\\downloads\\tiendaapp\\tiendaapp\\frmhistorialventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmhistorialventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -109,8 +109,7 @@
               "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmArticulos.cs [Dise\u00F1o]",
               "RelativeToolTip": "TiendaApp\\frmArticulos.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T00:35:15.788Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2026-03-04T00:35:15.788Z"
             },
             {
               "$type": "Document",
@@ -146,8 +145,7 @@
               "RelativeToolTip": "TiendaApp\\frmHistorialVentas.cs",
               "ViewState": "AgIAAHQAAAAAAAAAAAAUwHwAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T00:18:44.559Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-04T00:18:44.559Z"
             },
             {
               "$type": "Document",
@@ -194,8 +192,7 @@
               "RelativeToolTip": "TiendaApp\\frmArticulos.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAwwBUAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T00:18:44.749Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-04T00:18:44.749Z"
             },
             {
               "$type": "Document",

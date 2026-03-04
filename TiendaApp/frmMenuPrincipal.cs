@@ -8,6 +8,8 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+ // Commit construccion de formulario principal
+
 namespace TiendaApp
 {
     public partial class frmMenuPrincipal : Form

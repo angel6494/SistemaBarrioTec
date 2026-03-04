@@ -12,6 +12,7 @@ using TiendaApp.Data;
 
 namespace TiendaApp
 {
+    // Mejora final para evidencia de control de versiones
     public partial class frmHistorialVentas : Form
     {
         private void frmHistorialVentas_KeyDown(object sender, KeyEventArgs e)

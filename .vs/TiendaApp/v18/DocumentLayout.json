@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\paul1\\Downloads\\TiendaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|c:\\users\\paul1\\downloads\\tiendaapp\\tiendaapp\\frmhistorialventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmhistorialventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmmenuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmhistorialventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmhistorialventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\data\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmnuevaventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmnuevaventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmnuevaventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmnuevaventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmdetalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmbusquedaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmbusquedaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\frmbusquedacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\frmbusquedacliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\models\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\models\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\models\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\models\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|C:\\Users\\paul1\\Downloads\\TiendaApp\\tiendaapp\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E9530E7-9FAB-4C2A-9126-5D4B978CB58B}|TiendaApp\\TiendaApp.csproj|solutionrelative:tiendaapp\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmArticulos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmArticulos.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmArticulos.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmArticulos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendaApp\\frmArticulos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:35:15.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmNuevaVenta.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmNuevaVenta.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmNuevaVenta.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmNuevaVenta.cs",
+              "RelativeToolTip": "TiendaApp\\frmNuevaVenta.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAAwJ0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:42.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmHistorialVentas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmHistorialVentas.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmHistorialVentas.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmHistorialVentas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendaApp\\frmHistorialVentas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:42.626Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmHistorialVentas.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmHistorialVentas.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmHistorialVentas.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmHistorialVentas.cs",
+              "RelativeToolTip": "TiendaApp\\frmHistorialVentas.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAUwHwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmMenuPrincipal.cs",
+              "RelativeToolTip": "TiendaApp\\frmMenuPrincipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmMenuPrincipal.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmMenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmMenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendaApp\\frmMenuPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmClientes.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmClientes.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmClientes.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmClientes.cs",
+              "RelativeToolTip": "TiendaApp\\frmClientes.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmArticulos.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmArticulos.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmArticulos.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmArticulos.cs",
+              "RelativeToolTip": "TiendaApp\\frmArticulos.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmClientes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmClientes.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmClientes.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmClientes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendaApp\\frmClientes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Data\\DbContext.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\Data\\DbContext.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Data\\DbContext.cs",
+              "RelativeToolTip": "TiendaApp\\Data\\DbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmNuevaVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmNuevaVenta.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmNuevaVenta.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmNuevaVenta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "TiendaApp\\frmNuevaVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:42.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Program.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Program.cs",
+              "RelativeToolTip": "TiendaApp\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmDetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmDetalleVenta.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmDetalleVenta.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmDetalleVenta.cs",
+              "RelativeToolTip": "TiendaApp\\frmDetalleVenta.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAswBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmDetalleVenta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmDetalleVenta.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmDetalleVenta.cs",
+              "ToolTip": "E:\\01.Estudiantes\\Downloads\\TiendaApp\\TiendaApp\\frmDetalleVenta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmBusquedaArticulo.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmBusquedaArticulo.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmBusquedaArticulo.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmBusquedaArticulo.cs",
+              "RelativeToolTip": "TiendaApp\\frmBusquedaArticulo.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAswF8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmBusquedaCliente.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmBusquedaCliente.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\frmBusquedaCliente.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\frmBusquedaCliente.cs",
+              "RelativeToolTip": "TiendaApp\\frmBusquedaCliente.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VentaController.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Controllers\\VentaController.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\Controllers\\VentaController.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Controllers\\VentaController.cs",
+              "RelativeToolTip": "TiendaApp\\Controllers\\VentaController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\Venta.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\Models\\Venta.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\Venta.cs",
+              "RelativeToolTip": "TiendaApp\\Models\\Venta.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\Models\\DetalleVenta.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\DetalleVenta.cs",
+              "RelativeToolTip": "TiendaApp\\Models\\DetalleVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Articulo.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\Articulo.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\Models\\Articulo.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\Articulo.cs",
+              "RelativeToolTip": "TiendaApp\\Models\\Articulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "TiendaApp\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\paul1\\Downloads\\TiendaApp\\TiendaApp\\Models\\Cliente.cs",
+              "RelativeToolTip": "TiendaApp\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:18:44.76Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
